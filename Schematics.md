@@ -1,1 +1,1 @@
-[Schematic](https://github.com/Interbotix/ArbotixPro/blob/master/hardware/ArbotixProSchematic.pdf)
+[Schematic PDF](https://github.com/Interbotix/ArbotixPro/blob/master/hardware/ArbotixProSchematic.pdf)
