@@ -4,3 +4,4 @@
 * [[EagleCAD Design Files]]
 * [[Schematics]]
 * [[Firmware]]
+* [[CM730 Register Table]]
