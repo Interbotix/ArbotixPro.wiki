@@ -1,5 +1,3 @@
-* [CM730 reference documentation](http://support.robotis.com/en/product/darwin-op/references/reference/hardware_specifications/electronics/sub_controller_(cm-730).htm)
-
 Control Table consists of data regarding the current status and operation of CM-730. The user can control CM-730 by changing data of Control Table via Instruction packet.
 
 **EEPROM and RAM**
