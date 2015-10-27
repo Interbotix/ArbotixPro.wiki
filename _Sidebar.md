@@ -4,4 +4,4 @@
 * [[EagleCAD Design Files]]
 * [[Schematics]]
 * [[Firmware]]
-* [[CM730 Register Table]]
+* [[Arbotix-Pro Register Table]]
